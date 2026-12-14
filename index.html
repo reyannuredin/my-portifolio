@@ -1,170 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>My Portfolio</title>
-    <meta name="google-site-verification" content="x6Y7YI1wb2lvHrdOfwpHn4mrgrGiO02mxdddTQtV9sQ" />
-
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reyan Nuredin | Computer Science Student & Aspiring Software Developer</title>
+    <meta name="description" content="Portfolio of Reyan Nuredin, a Computer Science student learning web development and building a path toward becoming a software developer.">
+    <meta name="author" content="Reyan Nuredin">
+    <meta name="theme-color" content="#07140c">
+    <meta name="google-site-verification" content="x6Y7YI1wb2lvHrdOfwpHn4mrgrGiO02mxdddTQtV9sQ">
+    <link rel="canonical" href="https://reyannuredin.github.io/my-portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Reyan Nuredin | Portfolio">
+    <meta property="og:description" content="Computer Science student learning web development on the way to becoming a software developer.">
+    <meta property="og:url" content="https://reyannuredin.github.io/my-portfolio/">
+    <meta property="og:image" content="https://reyannuredin.github.io/my-portfolio/images/my-photo.jpg">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5a1f'/%3E%3Ctext x='32' y='45' font-size='36' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23190a02'%3ER%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;600&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Reyan Nuredin","jobTitle":"Computer Science Student","url":"https://reyannuredin.github.io/my-portfolio/","sameAs":["https://github.com/reyanuredin","https://linkedin.com/in/reyan-nuredin-707423400"]}</script>
 </head>
+<body id="top">
+    <a class="skip" href="#main">Skip to content</a>
 
-<body>
-
-    <!-- Navigation -->
-    <header>
-        <nav class="navbar">
-            <h2 class="logo">MyPortfolio</h2>
-            <br>
-            <div class="moving-box">
-                THIS IS MY PORTIFOLIO
-            </div>
-            <br>
-            <ul class="nav-links">
+    <header class="site-header">
+        <nav class="nav wrap" aria-label="Main">
+            <a href="#home" class="logo">Reyan<span>.</span></a>
+            <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Hero section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <p class="welcome"><strong>WELCOME TO MY PORTFOLIO</strong></p>
-
-            <p>Hello, my name is Reyan Nuredin, I'm a Computer Science Student
-                I am learning web development and building
-                my journey toward becoming a software developer.
-            </p>
-
-            <a href="#projects" class="btn">Explore My Work</a>
-        </div>
-        <div class="hero-image">
-            <img src="images/my-photo.jpg">
-        </div>
-
-    </section>
-
-    <!-- About section -->
-    <section id="about" class="section">
-        <h2>About Me</h2>
-
-        <p>
-            I am a Computer Science student passionate about technology, programming, and creating useful digital
-            solutions. I enjoy exploring new technologies, solving problems, and turning creative ideas into practical
-            applications. I am continuously developing my skills in web development, software engineering, and computer
-            science, with a strong desire to build innovative, efficient, and user-friendly solutions that make a
-            positive impact.
-        </p>
-    </section>
-    <section id="skills" class="section">
-        <h2>My Skills</h2>
-
-        <div class="skills-container">
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">Java</div>
-            <div class="skill">Python</div>
-            <div class="skill">C++</div>
-        </div>
-    </section>
-
-    <!-- Projects section -->
-    <section id="projects" class="section">
-        <h2>My Projects</h2>
-
-        <div class="projects-container">
-
-            <div class="project-card">
-                <h3>My First Website</h3>
-                <p>A simple website built using HTML.</p>
+    <main id="main">
+        <section id="home" class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="welcome">Welcome to my portfolio</p>
+                    <h1>Hi, I'm Reyan Nuredin</h1>
+                    <p class="role">Computer Science student and aspiring software developer.</p>
+                    <p class="lead">I'm learning web development and building my journey toward becoming a software developer, one project at a time.</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn primary">Explore my work</a>
+                        <a href="#contact" class="btn ghost">Contact me</a>
+                    </div>
+                </div>
+                <figure class="portrait">
+                    <img src="images/my-photo.jpg" width="640" height="793" alt="Portrait of Reyan Nuredin" fetchpriority="high">
+                </figure>
             </div>
+        </section>
 
-            <div class="project-card">
-                <h3>CSS Practice</h3>
-                <p>A collection of projects using CSS.</p>
-            </div>
-
-            <div class="project-card">
-                <h3>Future Project</h3>
-                <p>More exciting projects are coming soon.</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-<!-- Contact section -->
-        <section id="contact" class="section">
-            <h2>Contact Me</h2>
-
-            <p>Thank you for visiting my portfolio!</p>
-
-            <!-- Changed to a button for interactive toggling -->
-            <button id="contactBtn" class="btn">Contact Me</button>
-
-            <!-- Hidden container for your social media links -->
-            <div id="socialLinksContainer" class="social-container hidden">
-                <p class="social-intro">I use many social media platforms. Follow me on:</p>
-
-                <div class="social-links">
-                    <a href="https://facebook.com/reyanuredin" target="_blank" rel="noopener noreferrer"
-                        class="social-btn"> <i class="fa-brands fa-facebook"> </i><span> facebook</span> </a>
-                    <a href="https://tiktok.com/@reyan_nuredin" target="_blank" rel="noopener noreferrer"
-                        class="social-btn"><i class="fa-brands fa-tiktok"></i><span> TikTok</span></a>
-                    <a href="https://youtube.com/@reyanNuredin-m4g" target="_blank" rel="noopener noreferrer"
-                        class="social-btn"> <i class="fa-brands fa-youtube"></i>
-                        <span>YouTube</span>
-                        <a href="https://instagram.com/reyanuredin" target="_blank" rel="noopener noreferrer"
-                            class="social-btn"> <i class="fa-brands fa-instagram"></i>
-                            <span>Instagram</span>
-                            <a href="https://t.me/reyanuredin" target="_blank" rel="noopener noreferrer"
-                                class="social-btn"><i class="fa-brands fa-telegram"></i> <span> Telegram</span></a>
-                            <a href="https://linkedin.com/in/reyan-nuredin-707423400" target="_blank"
-                                rel="noopener noreferrer" class="social-btn"><i class="fa-brands fa-linkedin"></i>
-                                <span>
-                                    LinkedIn</span></a>
-                            <a href="https://github.com/reyanuredin" target="_blank" rel="noopener noreferrer"
-                                class="social-btn"><i class="fa-brands fa-github"></i> <span> GitHub</span></a>
-                            <a href="mailto:reyanuredin@gmail.com" class="social-btn"> <i
-                                    class="fa-solid fa-envelope"></i>
-                                <span>Email</span></a>
+        <section id="about">
+            <div class="wrap split">
+                <h2>About me</h2>
+                <div class="reveal">
+                    <p class="prose">I am a Computer Science student passionate about technology, programming, and creating useful digital solutions. I enjoy exploring new technologies, solving problems, and turning creative ideas into practical applications.</p>
+                    <p class="prose">I'm continuously developing my skills in web development, software engineering, and computer science, with a strong desire to build efficient, user-friendly solutions that make a positive impact.</p>
+                    <div class="grid cols-3">
+                        <article class="card"><i class="fa-solid fa-code" aria-hidden="true"></i><h3>Web development</h3><p>Learning to build clean, responsive websites.</p></article>
+                        <article class="card"><i class="fa-solid fa-microchip" aria-hidden="true"></i><h3>Software engineering</h3><p>Strengthening my foundations in programming.</p></article>
+                        <article class="card"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i><h3>Problem solving</h3><p>Turning creative ideas into practical applications.</p></article>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Footer -->
-        <footer>
-            <p>&copy; 2026 My Portfolio. All rights reserved.</p>
-        </footer>
+        <section id="skills">
+            <div class="wrap split">
+                <h2>My skills</h2>
+                <div class="reveal">
+                    <h3 class="group">Web development</h3>
+                    <ul class="chips"><li>HTML</li><li>CSS</li></ul>
+                    <h3 class="group">Programming languages</h3>
+                    <ul class="chips"><li>Java</li><li>Python</li><li>C++</li></ul>
+                </div>
+            </div>
+        </section>
 
-        <body id="top"></body>
-        <a href="#top" class="back-to-top">go to top </a>
+        <section id="projects">
+            <div class="wrap split">
+                <h2>My projects</h2>
+                <div class="reveal grid cols-3">
+                    <article class="card project">
+                        <span class="tag">HTML</span>
+                        <h3>My First Website</h3>
+                        <p>A simple website built using HTML.</p>
+                        <a class="more" href="https://github.com/reyanuredin" target="_blank" rel="noopener noreferrer">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </article>
+                    <article class="card project">
+                        <span class="tag">CSS</span>
+                        <h3>CSS Practice</h3>
+                        <p>A collection of projects using CSS.</p>
+                        <a class="more" href="https://github.com/reyanuredin" target="_blank" rel="noopener noreferrer">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </article>
+                    <article class="card project soon">
+                        <span class="tag">In progress</span>
+                        <h3>Future Project</h3>
+                        <p>More exciting projects are coming soon.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-        <!-- JavaScript to handle the button click -->
-        <script>
-            const contactBtn = document.getElementById('contactBtn');
-            const socialContainer = document.getElementById('socialLinksContainer');
+        <section id="education">
+            <div class="wrap split">
+                <h2>Education</h2>
+                <div class="reveal">
+                    <article class="card edu">
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                        <div>
+                            <h3>Computer Science</h3>
+                            <p>Currently studying Computer Science, with a focus on programming, software engineering, and web development.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-            contactBtn.addEventListener('click', () => {
-                // Toggles the 'hidden' class on and off
-                socialContainer.classList.toggle('hidden');
+        <section id="contact">
+            <div class="wrap split">
+                <h2>Contact me</h2>
+                <div class="reveal">
+                    <p class="prose">Thank you for visiting my portfolio! You can reach me by email or find me on any of the platforms below.</p>
+                    <a class="btn primary mail" href="mailto:reyanuredin@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> reyanuredin@gmail.com</a>
+                    <p class="group">I use many social media platforms. Follow me on:</p>
+                    <ul class="socials">
+                        <li><a href="https://github.com/reyanuredin" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></li>
+                        <li><a href="https://linkedin.com/in/reyan-nuredin-707423400" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+                        <li><a href="https://t.me/reyanuredin" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram" aria-hidden="true"></i>Telegram</a></li>
+                        <li><a href="https://instagram.com/reyanuredin" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</a></li>
+                        <li><a href="https://facebook.com/reyanuredin" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook" aria-hidden="true"></i>Facebook</a></li>
+                        <li><a href="https://tiktok.com/@reyan_nuredin" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok" aria-hidden="true"></i>TikTok</a></li>
+                        <li><a href="https://youtube.com/@reyanNuredin-m4g" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i>YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
 
-                // Optional: Updates button text based on state
-                if (socialContainer.classList.contains('hidden')) {
-                    contactBtn.textContent = 'Contact Me';
-                } else {
-                    contactBtn.textContent = 'Hide Social Links';
-                }
-            });
-        </script>
+    <footer>
+        <div class="wrap foot">
+            <p>&copy; 2026 Reyan Nuredin. All rights reserved.</p>
+            <a href="#top">Back to top</a>
+        </div>
+    </footer>
+
+    <a href="#top" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    <script src="script.js" defer></script>
 </body>
-</body>
-
 </html>
